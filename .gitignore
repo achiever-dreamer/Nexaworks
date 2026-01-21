@@ -1,0 +1,10 @@
+node_modules
+dist
+.evn.local
+.evn
+ATTRIBUTIONS.md
+GOOGLE_APPS_SCRIPT.gs
+GOOGLE_SHEETS_SETUP.md
+README.md
+SETUP_GUIDE.md
+guidelines
